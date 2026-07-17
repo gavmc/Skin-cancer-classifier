@@ -37,8 +37,8 @@ desktop.ini
 # Matplotlib cache
 .matplotlib/
 
-# Optional: large datasets and models (uncomment if not tracking them)
+# Large files (exceed GitHub's 100 MB limit)
+saved_model/
+test images/
 images/
-# GroundTruth.csv
-# saved_model/
-# test images/
+GroundTruth.csv
