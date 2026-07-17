@@ -97,7 +97,7 @@ class classifier(tf.keras.Model):
         return x
 
 
-loss=tf.keras.losses.BinaryCrossentropy()
+loss=tf.keras.losses.CategoricalCrossentropy()
 
 model = classifier()
 model.compile(loss=loss, optimizer='adam', metrics=['accuracy'])
