@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TensorFlow / Keras checkpoints (uncomment if you generate these)
+# *.ckpt
+# checkpoints/
+
+# Matplotlib cache
+.matplotlib/
+
+# Optional: large datasets and models (uncomment if not tracking them)
+images/
+# GroundTruth.csv
+# saved_model/
+# test images/
